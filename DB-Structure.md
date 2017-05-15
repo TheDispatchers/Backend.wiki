@@ -1,1 +1,1 @@
-![]( Backend/DB Structure.PNG )
+![](https://github.com/TheDispatchers/Backend/blob/master/DB%20Structure.PNG)
