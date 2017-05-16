@@ -54,4 +54,3 @@
             //sample observers does nothing with data :)
         }
     }
-`
