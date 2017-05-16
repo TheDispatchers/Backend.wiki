@@ -1,0 +1,2 @@
+iTax Vision: 
+We want to make a taxi booking application that streamlines the process of booking a taxi, by eliminating the need of an actual person accepting and assigning a taxi manually. While having the option to manually monitor/control the system from the backend.
