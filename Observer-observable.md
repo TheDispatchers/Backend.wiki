@@ -1,13 +1,13 @@
 `
     //EVENT DRIVEN OBSERVER PATTERN
-    public class Publisher
-    {
-        public Publisher()
+        public class Publisher
         {
-        var observable = new Observable();
-        observable.PublishData("Hello World!");
+            public Publisher()
+            {
+            var observable = new Observable();
+            observable.PublishData("Hello World!");
+            }
         }
-    }
 
     //Server will send data to this class's PublishData method
     public class Observable
