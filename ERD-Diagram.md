@@ -1,1 +1,1 @@
-![](https://github.com/TheDispatchers/Backend/blob/master/ERD.PNG)
+![](https://github.com/TheDispatchers/Backend/blob/master/Documents/ERD.PNG)
